@@ -1,0 +1,41 @@
+{
+  "title": "像素物语 · v3.1 新模板演示",
+  "fps": 24,
+  "scale": 4,
+  "bpm": 96.0,
+  "xfade_s": 0.4,
+  "scenes": [
+    {
+      "type": "starry_night",
+      "start_s": 0.0,
+      "end_s": 7.0,
+      "speaker": "合",
+      "lyric": "躺在学校操场看星空",
+      "place_label": "操场 · 星空",
+      "star_word": "★ 许愿"
+    },
+    {
+      "type": "love_letter",
+      "start_s": 7.0,
+      "end_s": 14.0,
+      "speaker": "他",
+      "lyric": "记得我写给你的情书",
+      "to_label": "致 那个戴耳机的你",
+      "label": "情书 · 未寄出"
+    },
+    {
+      "type": "graduation_day",
+      "start_s": 14.0,
+      "end_s": 21.0,
+      "speaker": "合",
+      "lyric": "毕业快乐 那年夏天",
+      "banner": "毕业快乐",
+      "year_label": "毕业 · 那年夏天"
+    }
+  ],
+  "cover": {
+    "duration_s": 3.0,
+    "main_title": "像素物语",
+    "subtitle": "v3.1 新模板演示"
+  }
+}
